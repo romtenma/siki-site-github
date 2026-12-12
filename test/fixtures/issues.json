@@ -1,0 +1,21 @@
+[
+  {
+    "number": 12,
+    "title": "Crash when the <title> is empty",
+    "comments": 2,
+    "created_at": "2026-12-01T03:00:00Z",
+    "updated_at": "2026-12-10T12:30:00Z",
+    "body": "Steps to reproduce",
+    "user": { "login": "alice" }
+  },
+  {
+    "number": 11,
+    "title": "Add a dark theme",
+    "comments": 0,
+    "created_at": "2026-11-20T00:00:00Z",
+    "updated_at": "2026-11-20T00:00:00Z",
+    "body": null,
+    "user": { "login": "bob" },
+    "pull_request": { "url": "https://api.github.com/repos/octo/hello.world/pulls/11" }
+  }
+]

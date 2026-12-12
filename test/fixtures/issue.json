@@ -1,0 +1,9 @@
+{
+  "number": 12,
+  "title": "Crash when the <title> is empty",
+  "comments": 2,
+  "created_at": "2026-12-01T03:00:00Z",
+  "updated_at": "2026-12-10T12:30:00Z",
+  "body": "Steps to reproduce:\r\n1. Open a page\r\n2. See the crash",
+  "user": { "login": "alice" }
+}
