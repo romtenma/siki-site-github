@@ -10,7 +10,7 @@
 // latest 100 open issues and pull requests, as the API returns them.
 
 // Only types come from the SDK, so the bundle holds this file's code alone.
-import type { BoardInfo, BoardRef, Post, SiteContext, SitePlugin, SiteRef, ThreadPage, ThreadRef, ThreadRow } from 'siki-site-plugin-sdk'
+import type { BoardInfo, BoardRef, Post, SiteContext, SitePlugin, SiteRef, ThreadPage, ThreadRef, ThreadRow } from '@romtenma/siki-site-plugin-sdk'
 
 const HOST = 'github.com'
 const API = 'https://api.github.com'
